@@ -1,0 +1,7 @@
+# 运行时写入，不入库
+lib/state.json
+lib/数据/搜索台账.json
+lib/数据/关系存档.json
+lib/数据/章节/
+*.old
+*.旧

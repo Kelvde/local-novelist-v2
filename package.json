@@ -1,0 +1,80 @@
+{
+ "name": "local-novelist-v2",
+ "version": "0.2.0",
+ "private": true,
+ "type": "module",
+ "main": "lib/index.js",
+ "dsh": {
+  "bundle": {
+   "patch": "./cordis.patch.yml"
+  }
+ },
+ "engines": {
+  "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+ },
+ "dshGo": {
+  "v": 1,
+  "title": {
+   "zh": "人味·全量",
+   "en": "Human Ink Full"
+  },
+  "icon": "write",
+  "wants": [
+   "draft",
+   "message"
+  ],
+  "contributes": {
+   "composer.tools": [
+    {
+     "id": "novel2",
+     "label": {
+      "zh": "人味开写（全量）",
+      "en": "Write"
+     },
+     "icon": "write"
+    },
+    {
+     "id": "cont2",
+     "label": {
+      "zh": "接着写（全量）",
+      "en": "Continue"
+     },
+     "icon": "play"
+    }
+   ],
+   "message.actions": [
+    {
+     "id": "fix2",
+     "label": {
+      "zh": "去AI味重写",
+      "en": "De-AI"
+     },
+     "icon": "refresh"
+    },
+    {
+     "id": "scan2",
+     "label": {
+      "zh": "文风体检",
+      "en": "Check"
+     },
+     "icon": "chart"
+    }
+   ],
+   "panels": [
+    {
+     "id": "dna2",
+     "title": {
+      "zh": "人味参数·全量",
+      "en": "Human DNA Full"
+     },
+     "icon": "chart",
+     "placement": [
+      "chat.panel",
+      "session.tab",
+      "features"
+     ]
+    }
+   ]
+  }
+ }
+}
